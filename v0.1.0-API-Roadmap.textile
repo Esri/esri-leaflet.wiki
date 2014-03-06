@@ -1,16 +1,19 @@
 # Goal
 
-Ultimatly to goal of Esri Leaflet is to become a serious and lightweight toolkit for building applications with ArcGIS services. this issue to to layout the issues and API roadmap for a v0.1.0 release of Esri Leaflet.
+Ultimately to goal of Esri Leaflet is to become a serious and lightweight toolkit for building applications with ArcGIS services. this issue to to layout the issues and API roadmap for a v0.1.0 release of Esri Leaflet.
 
 ## General
+
 * Rewrite of request layer to support more auth options and proxies and better retry tools.
 
 ## Dynamic Map Layer
+
 * Rock Solid `query` and `identify` tools
 * Support time-enabled services
 * Popup helper
 
 ## Feature Layer (and plugins)
+
 * Support time-enabled services
 * `query` tools
 * `FeatureManager` class Refactored from virtual grid and based on `L.Grid`
@@ -19,20 +22,25 @@ Ultimatly to goal of Esri Leaflet is to become a serious and lightweight toolkit
 * No more GeoJSON intermediary
 
 ## Tiled Map Layer
+
 * Rock Solid `query` and `identify` tools
 
 ## Basemaps
+
 * Finalize basemap list
 * Allow for label layers to be placed on top of all other layers
 
 ## Image Layer
+
 * Create a wrapper around `ImageServices`
 * Rock Solid `query` and `identify` tools
 * Support time-enabled services
 * Popup helper
 
 ## Utils
+
 Document all utility methods, make sure we have 2 way conversion of all data types.
 
 ## Tests
+
 Test coverage should start being measured and be very high (80-90%) for a v0.1.0 launch.
