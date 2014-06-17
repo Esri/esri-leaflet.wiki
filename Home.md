@@ -1,1 +1,1 @@
-Welcome to the esri-leaflet wiki!
+Welcome to the Esri Leaflet wiki!
