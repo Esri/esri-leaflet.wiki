@@ -1,0 +1,66 @@
+### Will Esri Leaflet replace the ArcGIS API for JavaScript?
+
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness the the JS API does in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes then easily available in Leaflet.
+
+Because of Leaflets rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to fill some of the features that are not implemented by Esri Leaflet.
+
+### What are the goals of Esri Leaflet?
+
+* Provide small reusable components for consuming Esri and ArcGIS services in Leaflet.
+* Provide a solid core of utilities that can be used to help developers integrate ArcGIS Services into Leaflet
+* Foster an ecosystem of plugins for consuming Esri and ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
+* Provide wrappers for common tasks like visualizing and querying feature services.
+
+### When will Esri Leaflet leave beta?
+
+When its ready. The beta period is essential for nailing the correct API structure and to allow experimentation so then when Esri Leaflet does leave beta there are no more massive API changes.
+
+Esri Leaflet is on track to leave beta in 2014.
+
+### How do you decide what features get included in Esri Leaflet?
+
+* Will including the feature benefit a significant number of developers?
+* Will including the feature allow for lots of new applications of Esri Leaflet?
+* Will including the feature significantly impact the size of Esri Leaflet?
+* How much work will it be to implement the feature?
+* Are there multiple people who need or are suggesting the feature?
+
+Features also might get built out as separate plugins that rely on the Esri Leaflet Core the [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
+
+If a feature looks like it be beneficial but might impact the size of the library or have a significant increase in complexity it makes a good candidate for a plugin.
+
+### I have an idea! What should I do?
+
+Please [file an issue](https://github.com/Esri/esri-leaflet/issues?state=open). Issues are a great way to discuss new ideas, build consensus and talk about implementation details.
+
+### When will you support "x"?
+
+Depends on what "x" is. There might already be work being done on the feature an issue filed to include the feature in the [issue tracker](https://github.com/Esri/esri-leaflet/issues). The feature might be a [good candidate for a plugin](https://github.com/Esri/esri-leaflet/issues?labels=Plugin+Canidate&page=1&state=open) or [on the roadmap](https://github.com/Esri/esri-leaflet/wiki/API-and-Plugin-Roadmap) for a future version.
+
+Esri Leaflet also provides generic helper methods for [making requests to ArcGIS REST APIS](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/utils.html) that can be used by Leaflet. These methods can be combined to support a wide variety of service with a little work.
+
+### Can you implement feature "x"?
+
+It depends if it meets the above criteria for if a feature should be included or not. The feature might a perfect fit and go in the roadmap or it may be best as a separate plugin. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get the discussion started.
+
+### When will feature "x" get done?
+
+You can [check the roadmap](https://github.com/Esri/esri-leaflet/wiki/API-and-Plugin-Roadmap) or the [milestones](https://github.com/Esri/esri-leaflet/issues/milestones) to see when features and releases are coming up.
+
+### I want to contribute. How can I help?
+
+Check out the [contributing guide](https://github.com/Esri/esri-leaflet/blob/master/CONTRIBUTING.md)!
+
+### I built something with Esri Leaflet can I show you?
+
+Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickarlt) or [@esripdx](http://twitter.com/esripdx). You can add your project to the list in the readme too.
+
+### I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?
+
+It depends if it meets the above criteria for if a feature should be included or not. The feature might a perfect fit and go in the roadmap or it may be best as a separate plugin. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get the discussion started.
+
+What are some good Leaflet Plugins?
+
+Coming Soon.
+
+
