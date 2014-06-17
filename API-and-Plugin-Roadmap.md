@@ -3,7 +3,7 @@
 * `L.esri.Tasks.Find` for Map Services
 * `L.esri.Tasks.Query` should be able to work with Map Services and Images Services
 * Enhance test coverage (mostly around events)
-* Add additional events to Feature Layers
+* Add additional events to Feature Layers `createLayer`, `addLayer`, `removeLayer`
 * Support for `dynamicLayers` on `L.esri.DynamicMapLayer`
 
 # 1.0.0
