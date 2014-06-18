@@ -76,7 +76,7 @@ It depends if it meets the above criteria for if a feature should be included or
 
 ### What are some good Leaflet Plugins?
 
-Make sure you check out the full list of (Leaflet plugins](http://leafletjs.com/plugins.html).
+Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/plugins.html).
 
 * [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - Drawing handlers for Leaflet shapes.
 * [Leaflet.label](https://github.com/Leaflet/Leaflet.label) - Add static text labels to the map, markers and shapes.
