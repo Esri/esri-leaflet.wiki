@@ -1,6 +1,21 @@
+* [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
+* [What are the goals of Esri Leaflet?](#what-are-the-goals-of-esri-leaflet)
+* [When will Esri Leaflet leave beta?](#when-will-esri-leaflet-leave-beta)
+* [How do you decide what features get included in Esri Leaflet?](#how-do-you-decide-what-features-get-included-in-esri-leaflet)
+* [I have an idea! What should I do?](#i-have-an-idea-what-should-i-do)
+* [When will you support "x"?](#when-will-you-support-x)
+* [Can you implement feature "x"?](#can-you-implement-feature-x)
+* [When will feature "x" get done?](#when-will-feature-x-get-done)
+* [I want to contribute. How can I help?](#i-want-to-contribute-how-can-i-help)
+* [I built something with Esri Leaflet can I show you?](#i-built-something-with-esri-leaflet-can-i-show-you)
+* [I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?](i-built-a-reusable-component-layer-type-api-wrapper-ui-control-ect-can-i-contribute-it-to-esri-leaflet)
+* [What are some good Leaflet Plugins?](#what-are-some-good-leaflet-plugins)
+
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
 Absolutely not. Esri Leaflet does not have nearly the level of API completeness the the JS API does in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes then easily available in Leaflet.
+
+If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet [checkout this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of this talk being given at the Esri Dev Summit 2014
 
 Because of Leaflets rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to fill some of the features that are not implemented by Esri Leaflet.
 
