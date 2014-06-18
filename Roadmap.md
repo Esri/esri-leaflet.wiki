@@ -14,7 +14,7 @@ This roadmap represents what me (Patrick Arlt) will be working on and what featu
 * Travis CI testing
 * Look into testing on Sauce Labs
 
-## Esri Leaflet Routing Plugin - Fall 2014
+## Esri Leaflet Routing Plugin - Fall/Winter 2014
 
 Unsure if these should be services or tasks.
 
@@ -25,7 +25,7 @@ Unsure if these should be services or tasks.
 * `L.esri.Layers.DirectionsLayer`
 * `L.esri.Layers.TrafficLayer`
 
-## Updated Esri Leaflet Demographic Plugin - Fall 2014
+## Updated Esri Leaflet Demographic Plugin - Fall/Winter 2014
 
 Retire the current https://github.com/Esri/esri-leaflet-demographic-layer plugin for a new plugin to handle a wider variety of demographic tasks. L.esri.Layers.DemographicLayer should be able to inherit from DynamicMapLayer to keep the codebase small.
 
