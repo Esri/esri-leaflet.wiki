@@ -59,8 +59,18 @@ Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickar
 
 It depends if it meets the above criteria for if a feature should be included or not. The feature might a perfect fit and go in the roadmap or it may be best as a separate plugin. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get the discussion started.
 
-What are some good Leaflet Plugins?
+### What are some good Leaflet Plugins?
 
-Coming Soon.
+Make sure you check out the full list of (Leaflet plugins](http://leafletjs.com/plugins.html).
 
-
+* [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - Drawing handlers for Leaflet shapes.
+* [Leaflet.label](https://github.com/Leaflet/Leaflet.label) - Add static text labels to the map, markers and shapes.
+* [Proj4Leafelt](https://github.com/kartena/Proj4Leaflet) - Use proj4js to handle a wide variety of spatial references.
+* [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen) - Take a map full screen using the new HTML 5 fullscreen APIs.
+* [Leaflet.zoomslider](http://kartena.github.io/Leaflet.zoomslider/) - A zoom slider control.
+* [Leaflet.Pancontrol](http://kartena.github.io/Leaflet.Pancontrol/) - A control for panning the map.
+* [Leaflet-MiniMap](https://github.com/Norkart/Leaflet-MiniMap) - A minimap control.
+* [Leaflet.loading](https://github.com/ebrelsford/Leaflet.loading) - Customizable loading spinner.
+* [Leaflet.contextmenu](https://github.com/aratcliffe/Leaflet.contextmenu) - Customizable right click menu
+* [Leaflet.NavBar](https://github.com/davidchouse/Leaflet.NavBar) - Simple navigation toolbar with foreward/backward and home buttons.
+* [Leaflet.Locate](https://github.com/domoritz/leaflet-locatecontrol) - Use the HTML 5 Geolocation API to center the map.
