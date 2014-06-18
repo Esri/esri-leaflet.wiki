@@ -17,7 +17,7 @@ Absolutely not. Esri Leaflet does not have nearly the level of API completeness 
 
 If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet [checkout this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of this talk being given at the Esri Dev Summit 2014
 
-Because of Leaflets rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to fill some of the features that are not implemented by Esri Leaflet.
+Because of Leaflets rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to fill some of the features that are not implemented by Esri Leaflet. A list of good plugins can be found [in this FAQ](#what-are-some-good-leaflet-plugins) as well as the full [Leaflet plugin list](http://leafletjs.com/plugins.html).
 
 ### What are the goals of Esri Leaflet?
 
