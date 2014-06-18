@@ -40,7 +40,7 @@ Esri Leaflet is on track to leave beta in 2014.
 * How much work will it be to implement the feature?
 * Are there multiple people who need or are suggesting the feature?
 
-Features also might get built out as separate plugins that rely on the Esri Leaflet Core the [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
+Features also might get built out as separate plugins that rely on the Esri Leaflet Core. The [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
 
 If a feature looks like it be beneficial but might impact the size of the library or have a significant increase in complexity it makes a good candidate for a plugin.
 
