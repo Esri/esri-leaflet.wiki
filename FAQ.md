@@ -89,3 +89,5 @@ Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/
 * [Leaflet.contextmenu](https://github.com/aratcliffe/Leaflet.contextmenu) - Customizable right click menu
 * [Leaflet.NavBar](https://github.com/davidchouse/Leaflet.NavBar) - Simple navigation toolbar with foreward/backward and home buttons.
 * [Leaflet.Locate](https://github.com/domoritz/leaflet-locatecontrol) - Use the HTML 5 Geolocation API to center the map.
+* [Omnivore](https://github.com/mapbox/leaflet-omnivore) - Consume CSV, KML, GPX, WKT and TopoJSON data with Leafelt
+* [Leaflet.MagnifyingGlass](https://github.com/bbecquet/Leaflet.MagnifyingGlass) - A Magnifying glass style interface for Leaflet.
