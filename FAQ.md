@@ -13,7 +13,7 @@
 
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
-Absolutely not. Esri Leaflet does not have nearly the level of API completeness the the JS API does in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes then easily available in Leaflet.
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness the the JS API does in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes them easily available in Leaflet.
 
 If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet [checkout this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of this talk being given at the Esri Dev Summit 2014
 
