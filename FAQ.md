@@ -9,6 +9,8 @@
 * [I want to contribute. How can I help?](#i-want-to-contribute-how-can-i-help)
 * [I built something with Esri Leaflet can I show you?](#i-built-something-with-esri-leaflet-can-i-show-you)
 * [I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?](i-built-a-reusable-component-layer-type-api-wrapper-ui-control-ect-can-i-contribute-it-to-esri-leaflet)
+* [What are the terms of use for Esri map tiles?](#what-are-the-terms-of-use-for-esri-map-tiles)
+* [Which services require authentication?](#which-services-require-authentication)
 * [What are some good Leaflet Plugins?](#what-are-some-good-leaflet-plugins)
 
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
@@ -73,6 +75,23 @@ Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickar
 ### I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?
 
 It depends if it meets the above criteria for if a feature should be included or not. The feature might a perfect fit and go in the roadmap or it may be best as a separate plugin. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get the discussion started.
+
+### What are the terms of use for Esri map tiles?
+
+The terms are use are available here in a [plain english version](https://developers.arcgis.com/en/terms/). There is also a [FAQ](https://developers.arcgis.com/en/terms/faq/) that covers many common questions, including tile usage.
+
+### Which services require authentication?
+
+Premium Esri services like [directions](https://developers.arcgis.com/en/features/directions/), [GeoEnrichemnt](https://developers.arcgis.com/en/features/geo-enrichment/), and [spatial analysis](http://www.arcgis.com/features/features-spatial-analysis.html) all require authentication.
+
+The Esri Basemaps are free to use and do not require authentication but have have limits to their monthly useage. You can learn more about the limits on the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
+
+Geocoding is also free to use within monthly limits but if you need to persist the points in your own system you must authenticate. More information about this is available in the [Esri Leaflet Geocoder summary](https://github.com/Esri/esri-leaflet-geocoder#terms-and-conditions)
+
+Authentication is also required if you want to use private services on your ArcGIS Online account (services that have not been shared publically).
+
+Learn more about getting [tokens and authentication](https://developers.arcgis.com/authentication/index.html).
+
 
 ### What are some good Leaflet Plugins?
 
