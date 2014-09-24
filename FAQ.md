@@ -15,7 +15,7 @@
 
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
-Absolutely not. Esri Leaflet does not have nearly the level of API completeness the the JS API does in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes them easily available in Leaflet.
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness the JS API does in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes them easily available in Leaflet.
 
 If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet [checkout this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of this talk being given at the Esri Dev Summit 2014
 
@@ -30,7 +30,7 @@ Because of Leaflets rich plugin ecosystem Esri Leaflet users can leverage Leafle
 
 ### When will Esri Leaflet leave beta?
 
-When its ready. The beta period is essential for nailing the correct API structure and to allow experimentation so then when Esri Leaflet does leave beta there are no more massive API changes.
+When it's ready. The beta period is essential for nailing the correct API structure and to allow experimentation so then when Esri Leaflet does leave beta there are no more massive API changes.
 
 Esri Leaflet is on track to leave beta in 2014.
 
@@ -84,7 +84,7 @@ The terms are use are available here in a [plain english version](https://develo
 
 Premium Esri services like [directions](https://developers.arcgis.com/en/features/directions/), [GeoEnrichemnt](https://developers.arcgis.com/en/features/geo-enrichment/), and [spatial analysis](http://www.arcgis.com/features/features-spatial-analysis.html) all require authentication.
 
-The Esri Basemaps are free to use and do not require authentication but have have limits to their monthly useage. You can learn more about the limits on the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
+The Esri Basemaps are free to use and do not require authentication but have have limits to their monthly usage. You can learn more about the limits on the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
 
 Geocoding is also free to use within monthly limits but if you need to persist the points in your own system you must authenticate. More information about this is available in the [Esri Leaflet Geocoder summary](https://github.com/Esri/esri-leaflet-geocoder#terms-and-conditions)
 
