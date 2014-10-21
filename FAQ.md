@@ -12,6 +12,7 @@
 * [What are the terms of use for Esri map tiles?](#what-are-the-terms-of-use-for-esri-map-tiles)
 * [Which services require authentication?](#which-services-require-authentication)
 * [What are some good Leaflet Plugins?](#what-are-some-good-leaflet-plugins)
+* [What browsers does Esri Leaflet support](#what-browsers-does-esri-leaflet-support)
 
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
@@ -110,3 +111,7 @@ Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/
 * [Leaflet.Locate](https://github.com/domoritz/leaflet-locatecontrol) - Use the HTML 5 Geolocation API to center the map.
 * [Omnivore](https://github.com/mapbox/leaflet-omnivore) - Consume CSV, KML, GPX, WKT and TopoJSON data with Leafelt
 * [Leaflet.MagnifyingGlass](https://github.com/bbecquet/Leaflet.MagnifyingGlass) - A Magnifying glass style interface for Leaflet.
+
+### What browsers does Esri Leaflet support
+
+Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/features.html with the exception of Internet Explorer 7. If you need IE 7 support please use the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/).
