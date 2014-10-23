@@ -11,8 +11,8 @@ This roadmap represents what me (Patrick Arlt) will be working on and what featu
 * [X] Automate release process
 * [X] Install via Bower, Component and NPM (https://github.com/Leaflet/Leaflet/blob/master/build/publish.sh might be helpful here)
 * [X] Travis CI testing
-* [ ] Support for `dynamicLayers` on `L.esri.DynamicMapLayer`
-* [ ] Look into testing on Sauce Labs
+* [X] Support for `dynamicLayers` on `L.esri.DynamicMapLayer` - overall not worth the effort. Very few people make use of this feature and it would complicate the implementation greatly.
+* [X] Look into testing on Sauce Labs - https://github.com/Esri/esri-leaflet/issues/382
 
 ## Esri Leaflet Routing Plugin - Fall/Winter 2014
 
