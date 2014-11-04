@@ -13,7 +13,7 @@
 * [Which services require authentication?](#which-services-require-authentication)
 * [What are some good Leaflet Plugins?](#what-are-some-good-leaflet-plugins)
 * [What browsers does Esri Leaflet support?](#what-browsers-does-esri-leaflet-support)
-* [What versions of ArcGIS Server does Esri Leaflet support](#what-versions-of-arcgis-server-does-esri-leaflet-support)
+* [What versions of ArcGIS Server does Esri Leaflet support?](#what-versions-of-arcgis-server-does-esri-leaflet-support)
 
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
