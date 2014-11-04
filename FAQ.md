@@ -12,7 +12,8 @@
 * [What are the terms of use for Esri map tiles?](#what-are-the-terms-of-use-for-esri-map-tiles)
 * [Which services require authentication?](#which-services-require-authentication)
 * [What are some good Leaflet Plugins?](#what-are-some-good-leaflet-plugins)
-* [What browsers does Esri Leaflet support](#what-browsers-does-esri-leaflet-support)
+* [What browsers does Esri Leaflet support?](#what-browsers-does-esri-leaflet-support)
+* [What versions of ArcGIS Server does Esri Leaflet support](#what-versions-of-arcgis-server-does-esri-leaflet support)
 
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
@@ -112,6 +113,14 @@ Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/
 * [Omnivore](https://github.com/mapbox/leaflet-omnivore) - Consume CSV, KML, GPX, WKT and TopoJSON data with Leafelt
 * [Leaflet.MagnifyingGlass](https://github.com/bbecquet/Leaflet.MagnifyingGlass) - A Magnifying glass style interface for Leaflet.
 
-### What browsers does Esri Leaflet support
+### What browsers does Esri Leaflet support?
 
 Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/features.html with the exception of Internet Explorer 7. If you need IE 7 support please use the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/).
+
+### What versions of ArcGIS Server does Esri Leaflet support?
+
+In general Esri Leaflet supports any version of ArcGIS Sever that is not retired. You can see if you version of ArcGIS Server is supported in [this support lifecycle document](http://downloads.esri.com/support/product%20life%20cycle/server_gis/ArcGISServer_PLC.pdf).
+
+If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server]() or use the `useCORS` option to `false` when using Esri Leaflet.
+
+ArcGIS Server 9.3 is not supported. There are known bugs with `L.esri.DynamicMapLayer`.
