@@ -2,24 +2,12 @@ This roadmap represents what me (Patrick Arlt) will be working on and what featu
 
 ## 1.0.0 - Fall/Winter 2014
 
-Esri Leaflet 1.0.0 will be released shortly after the Leaflet 1.0.0 release and will ONLY be compatible with Leaflet 1.0.0 or higher.
+Major work is complete for Esri Leaflet 1.0.0 and will be released shortly after the Leaflet 1.0.0 release and will ONLY be compatible with Leaflet 1.0.0 or higher.
 
-## Esri Leaflet Routing Plugin - Fall/Winter 2014
+## Esri Leaflet Routing Plugin - Late 2014/Early 2015
 
-Unsure if these should be services or tasks.
+An early draft of a proposed API will be available soon!
 
-* `L.esri.Services.Directions`
-* `L.esri.Services.DriveTimeService`
-* `L.esri.Services.WalkTimeService`
-* `L.esri.Services.ClosestFacilityService`
-* `L.esri.Layers.DirectionsLayer`
-* `L.esri.Layers.TrafficLayer`
+## Updated Esri Leaflet Demographic Plugin - Spring 2015
 
-## Updated Esri Leaflet Demographic Plugin - Fall/Winter 2014
-
-Retire the current https://github.com/Esri/esri-leaflet-demographic-layer plugin for a new plugin to handle a wider variety of demographic tasks. L.esri.Layers.DemographicLayer should be able to inherit from DynamicMapLayer to keep the codebase small.
-
-Unsure if enrichment should be done as a task or a service.
-
-* `L.esri.Layers.DemographicLayer`
-* `L.esri.Services.EnrichmentService`
+The original Esri Leaflet [demographic plugin](https://github.com/Esri/esri-leaflet-demographic-layer) is no longer compatible and has been deprecated. A new plugin for comsuming the GeoEnrichment Service and Demographic Maps will be available soon.
