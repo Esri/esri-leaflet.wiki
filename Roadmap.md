@@ -6,7 +6,7 @@ Major work is complete for Esri Leaflet 1.0.0.  The update will be released shor
 
 ## Esri Leaflet Routing Plugin - Early 2015
 
-An early draft of a proposed API will be available soon!
+An early draft / proposed API can be found [here](https://github.com/esri/esri-leaflet-routing)
 
 ## Updated Esri Leaflet Demographic Plugin - Spring 2015
 
