@@ -1,4 +1,6 @@
+* [What exactly is Esri Leaflet?  Is it a replacement for Leaflet?](#what-is-esri-leaflet)
 * [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
+* [What is the benefit of using Esri Leaflet over using Leaflet all by itself?](#why-use-esri-leaflet)
 * [What are the goals of Esri Leaflet?](#what-are-the-goals-of-esri-leaflet)
 * [When will Esri Leaflet leave beta?](#when-will-esri-leaflet-leave-beta)
 * [How do you decide what features get included in Esri Leaflet?](#how-do-you-decide-what-features-get-included-in-esri-leaflet)
@@ -15,13 +17,23 @@
 * [What browsers does Esri Leaflet support?](#what-browsers-does-esri-leaflet-support)
 * [What versions of ArcGIS Server does Esri Leaflet support?](#what-versions-of-arcgis-server-does-esri-leaflet-support)
 
+### What is Esri Leaflet?
+
+Esri Leaflet is a series of API plugins for the open-source javascript mapping library [Leaflet](http://leafletjs.com/).  It is *not* a fork/improvement/replacement for Leaflet, but rather additional code aimed at making it convenient, intuitive (and even pleasurable!) to mashup data and services from ArcGIS Server and ArcGIS Online in Leaflet applications.
+ 
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
-Absolutely not. Esri Leaflet does not have nearly the level of API completeness the JS API does in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes them easily available in Leaflet.
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the JS API in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes them easily available in Leaflet.
 
 If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet [checkout this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of this talk being given at the Esri Dev Summit 2014
 
-Because of Leaflets rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to fill some of the features that are not implemented by Esri Leaflet. A list of good plugins can be found [in this FAQ](#what-are-some-good-leaflet-plugins) as well as the full [Leaflet plugin list](http://leafletjs.com/plugins.html).
+Because of Leaflet's rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to fill some of the features that are not implemented by Esri Leaflet. A list of good plugins can be found [in this FAQ](#what-are-some-good-leaflet-plugins) as well as the full [Leaflet plugin list](http://leafletjs.com/plugins.html).
+
+### Why use Esri Leaflet?
+
+Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online services into Leaflet applications.  We see two different primary use cases for the plugins that we've created.
+1. Esri Leaflet is a great choice for developers who are excited about Leaflet and want to incorporate live authoritative content from government agencies and other organizations instead of relying on [ETL](http://en.wikipedia.org/wiki/Extract,_transform,_load) (followed by republishing static/duplicative content).
+2. Because Esri offers [low cost hosting](https://developers.arcgis.com/en/credits/) which makes it simple to publish feature services that emit native GeoJSON, Esri Leaflet also provides a viable alternative to developers who love Leaflet and prefer to skip maintaining a PostGIS instance and writing their own services to execute spatial queries.
 
 ### What are the goals of Esri Leaflet?
 
