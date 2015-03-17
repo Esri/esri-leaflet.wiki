@@ -32,8 +32,8 @@ Because of Leaflet's rich plugin ecosystem Esri Leaflet users can leverage Leafl
 ### Why use Esri Leaflet?
 
 Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online services into Leaflet applications.  We see two different primary use cases for the plugins that we've created.
-1. Esri Leaflet is a great choice for developers who are excited about Leaflet and want to incorporate live authoritative content from government agencies and other organizations instead of relying on [ETL](http://en.wikipedia.org/wiki/Extract,_transform,_load) (followed by republishing static/duplicative content).
-2. Because Esri offers [low cost hosting](https://developers.arcgis.com/en/credits/) which makes it simple to publish feature services that emit native GeoJSON, Esri Leaflet also provides a viable alternative to developers who love Leaflet and prefer to skip maintaining a PostGIS instance and writing their own services to execute spatial queries.
+* Esri Leaflet is a great choice for developers who are excited about Leaflet and want to incorporate live authoritative content from government agencies and other organizations instead of relying on [ETL](http://en.wikipedia.org/wiki/Extract,_transform,_load) (followed by republishing static/duplicative content).
+* Because Esri offers [low cost hosting](https://developers.arcgis.com/en/credits/) which makes it simple to publish feature services that emit native GeoJSON, Esri Leaflet also provides a viable alternative to developers who love Leaflet and prefer to skip maintaining a PostGIS instance and writing their own services to execute spatial queries.
 
 ### What are the goals of Esri Leaflet?
 
