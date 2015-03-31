@@ -46,7 +46,7 @@ Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online se
 
 When it's ready. The beta period is essential for nailing the correct API structure and to allow experimentation so then when Esri Leaflet does leave beta there are no more massive API changes.
 
-Esri Leaflet is on track to leave beta in 2014.
+Esri Leaflet is on track to leave beta in 2015, shortly after Leaflet itself reaches its 1.0 milestone.
 
 ### How do you decide what features get included in Esri Leaflet?
 
