@@ -88,7 +88,7 @@ Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickar
 
 ### I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?
 
-It depends if it meets the above criteria for if a feature should be included or not. The feature might a perfect fit and go in the roadmap or it may be best as a separate plugin. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get the discussion started.
+It depends if it meets the above criteria. The feature might be a perfect fit in Esri Leaflet core or it may work better as a separate plugin. In general, we are happy to chat about it.  [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is typically the best way to get the discussion started.
 
 ### What are the terms of use for Esri map tiles?
 
