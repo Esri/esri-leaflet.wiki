@@ -56,9 +56,9 @@ Esri Leaflet is on track to leave beta in 2015, shortly after Leaflet itself rea
 * How much work will it be to implement the feature?
 * Are there multiple people who need or are suggesting the feature?
 
-Features also might get built out as separate plugins that rely on the Esri Leaflet Core. The [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
+Features are also sometimes built out as separate plugins that rely on the Esri Leaflet Core. The [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
 
-If a feature looks like it be beneficial but might impact the size of the library or have a significant increase in complexity it makes a good candidate for a plugin.
+If a feature looks like it would be beneficial but might impact the size of the library or require a significant increase in complexity it might work better as a plugin.
 
 ### I have an idea! What should I do?
 
@@ -72,11 +72,11 @@ Esri Leaflet also provides generic helper methods for [making requests to ArcGIS
 
 ### Can you implement feature "x"?
 
-It depends if it meets the above criteria for if a feature should be included or not. The feature might a perfect fit and go in the roadmap or it may be best as a separate plugin. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get the discussion started.
+It depends if it meets the above criteria for if a feature should be included. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get a discussion started.
 
 ### When will feature "x" get done?
 
-You can [check the roadmap](https://github.com/Esri/esri-leaflet/wiki/API-and-Plugin-Roadmap) or the [milestones](https://github.com/Esri/esri-leaflet/issues/milestones) to see when features and releases are coming up.
+You can [check the roadmap](https://github.com/Esri/esri-leaflet/wiki/API-and-Plugin-Roadmap) or the [milestones](https://github.com/Esri/esri-leaflet/issues/milestones) to see when features and releases are planned.
 
 ### I want to contribute. How can I help?
 
@@ -84,28 +84,27 @@ Check out the [contributing guide](https://github.com/Esri/esri-leaflet/blob/mas
 
 ### I built something with Esri Leaflet can I show you?
 
-Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickarlt) or [@esripdx](http://twitter.com/esripdx). You can add your project to the list in the readme too.
+Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickarlt), [@geogangster](http://twitter.com/geogangster) or [@esripdx](http://twitter.com/esripdx). You can add your project to the list in the readme too.
 
 ### I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?
 
-It depends if it meets the above criteria. The feature might be a perfect fit in Esri Leaflet core or it may work better as a separate plugin. In general, we are happy to chat about it.  [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is typically the best way to get the discussion started.
+It depends if it meets the criteria above. The feature might be a perfect fit in Esri Leaflet core or it may work better as a separate plugin. In general, we are happy to chat about it.  [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is typically the best way to get the discussion started.
 
 ### What are the terms of use for Esri map tiles?
 
-The terms are use are available here in a [plain english version](https://developers.arcgis.com/en/terms/). There is also a [FAQ](https://developers.arcgis.com/en/terms/faq/) that covers many common questions, including tile usage.
+The terms of use are available here in a [plain english version](https://developers.arcgis.com/en/terms/). There is also a [FAQ](https://developers.arcgis.com/en/terms/faq/) that covers many common questions, including some pertaining to consuming tiles.
 
 ### Which services require authentication?
 
-Premium Esri services like [directions](https://developers.arcgis.com/en/features/directions/), [GeoEnrichemnt](https://developers.arcgis.com/en/features/geo-enrichment/), and [spatial analysis](http://www.arcgis.com/features/features-spatial-analysis.html) all require authentication.
+Premium Esri services like [Directions](https://developers.arcgis.com/en/features/directions/), [Geoenrichemnt](https://developers.arcgis.com/en/features/geo-enrichment/), and [Spatial Analysis](http://www.arcgis.com/features/features-spatial-analysis.html) all require authentication.
 
-The Esri Basemaps are free to use and do not require authentication but have have limits to their monthly usage. You can learn more about the limits on the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
+Esri Basemaps are free to use and do not require authentication. You can learn more about limits on the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
 
-Geocoding is also free to use within monthly limits but if you need to persist the points in your own system you must authenticate. More information about this is available in the [Esri Leaflet Geocoder summary](https://github.com/Esri/esri-leaflet-geocoder#terms-and-conditions)
+Geocoding is free to use within monthly limits but if you need to persist results in your own system you must authenticate with the service when making requests. More information about this is available in the [Esri Leaflet Geocoder summary](https://github.com/Esri/esri-leaflet-geocoder#terms-and-conditions)
 
-Authentication is also required if you want to use private services on your ArcGIS Online account (services that have not been shared publically).
+Authentication is also required if you want to use private services from your ArcGIS Online account (services that have not been shared publicly).
 
 Learn more about getting [tokens and authentication](https://developers.arcgis.com/authentication/index.html).
-
 
 ### What are some good Leaflet Plugins?
 
@@ -133,6 +132,6 @@ Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/features
 
 In general Esri Leaflet supports any version of ArcGIS Sever that is not retired. You can see if you version of ArcGIS Server is supported in [this support lifecycle document](http://downloads.esri.com/support/product%20life%20cycle/server_gis/ArcGISServer_PLC.pdf).
 
-If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server]() or use the `useCORS` option to `false` when using Esri Leaflet.
+If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server]() or set the `useCORS` option to `false` when using Esri Leaflet.
 
 ArcGIS Server 9.3 is not supported. There are known bugs with `L.esri.DynamicMapLayer`.
