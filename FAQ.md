@@ -2,7 +2,6 @@
 * [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
 * [What is the benefit of using Esri Leaflet over using Leaflet all by itself?](#why-use-esri-leaflet)
 * [What are the goals of Esri Leaflet?](#what-are-the-goals-of-esri-leaflet)
-* [When will Esri Leaflet leave beta?](#when-will-esri-leaflet-leave-beta)
 * [How do you decide what features get included in Esri Leaflet?](#how-do-you-decide-what-features-get-included-in-esri-leaflet)
 * [I have an idea! What should I do?](#i-have-an-idea-what-should-i-do)
 * [When will you support "x"?](#when-will-you-support-x)
@@ -41,12 +40,6 @@ Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online se
 * Provide a solid core of utilities that can be used to help developers integrate ArcGIS Services into Leaflet
 * Foster an ecosystem of plugins for consuming Esri and ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
 * Provide wrappers for common tasks like visualizing and querying feature services.
-
-### When will Esri Leaflet leave beta?
-
-When it's ready. The beta period is essential for nailing the correct API structure and to allow experimentation so then when Esri Leaflet does leave beta there are no more massive API changes.
-
-Esri Leaflet is on track to leave beta in 2015, shortly after Leaflet itself reaches its 1.0 milestone.
 
 ### How do you decide what features get included in Esri Leaflet?
 
