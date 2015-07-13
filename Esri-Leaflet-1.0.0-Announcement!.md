@@ -17,7 +17,7 @@ We will follow up the initial release of these plugins with 1.0.0 releases for o
 
 ### Esri Leaflet and Leaflet 1.0
 
-When Leaflet 1.0 is released we will most likely release either a 2.0 beta 1 or a 2.0.0 release. Future releases of Esri Leaflet will be fully compliant with [SemVer](http://semver.org/):
+When Leaflet 1.0 is released we will most likely release either a 2.0 beta 1 or a 2.0.0 release of Esri Leaflet. Future releases of Esri Leaflet will be fully compliant with [SemVer](http://semver.org/):
 
 * 1.0.X - stable and compatible with Leaflet 0.7.3, bug fixes only
 * 2.X.X - stable and compatible with Leaflet 1.X.X, new features and bug fixes
