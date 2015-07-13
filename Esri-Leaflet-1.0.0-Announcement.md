@@ -12,7 +12,6 @@ He isn't lying, Leaflet 0.7.3 was released over a year ago and has been stable a
 * [esri-leaflet-geocoder](https://github.com/Esri/esri-leaflet-geocoder)
 * [esri-leaflet-heatmap-feature-layer](https://github.com/Esri/esri-leaflet-heatmap-feature-layer/)
 * [esri-leaflet-clustered-feature-layer](https://github.com/Esri/esri-leaflet-clustered-feature-layer/)
-* [esri-leaflet-renderers](https://github.com/Esri/esri-leaflet-renderers)
 * [esri-leaflet-gp](https://github.com/jgravois/esri-leaflet-gp)
 
 We will follow up the initial release of these plugins with 1.0.0 releases for other plugins like renderers later.
