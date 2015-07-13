@@ -58,7 +58,7 @@ The major change will be relying solely on Leaflet 1.0 which offers quite a few 
 Overall this means that apps will fun faster, smoother and better while enabling a few excellent new features:
 
 * Vector tiles with fractional zoom levels
-* Support for non-mercator spatial references
+* Substantially better support for non-mercator spatial references
 * Fine grain control of layer ordering
 * Handling of larger numbers of vector shapes
 
