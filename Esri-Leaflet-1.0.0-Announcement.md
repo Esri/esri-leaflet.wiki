@@ -29,8 +29,14 @@ This means that you can use a stable release of Esri Leaflet without having to w
 
 There are [breaking changes in Esri Leaflet 1.0](https://github.com/Esri/esri-leaflet/blob/master/CHANGELOG.md#100) please read the through the changes carefully and make adaptations to your code. In general you will probably need to make changes if you:
 
+* Are using `FeatureLayer`, `DynamicMapLayer`, or `ImageLayer` as we now expect the `url` of the resource you want to load to be provided within an options object.
+```js
+L.esri.featureLayer({
+  url: 'http://server/arcgis/rest/services/{servicename}/FeatureServer/0/'
+}).addTo(map);
+```
+* Are using `thing.query()`, `thing.identify()` or `thing.find()` or the `Find`, `Query` or `Identify` tasks. Callbacks now can be run multiple times to allow for handling of authentication errors. Make sure you either `return` after handling errors and/or check for a successful response before proceeding. Never assume a response succeeded.
 * Are using `L.esri.Services.FeatureLayer` - this has been renamed to `L.esri.Services.FeatureLayerService`
-* Are using `thing.query()`, `thing.identify()` or `thing.find()` or the `Find`, `Query` or `Identify` tasks. Callbacks now can be run multiple times to allow for handling of authentication errors. Make sure you either `return` after handling errors and/or check for a successful response before using it. Never assume a response succeed.
 
 ```js
 // assume layer requires a token
