@@ -1,12 +1,12 @@
-It's what all of you have been waiting for, a stable release of Esri Leaflet! Many, many people I have talked to have loved using Esri Leaflet for building custom apps on top of or with ArcGIS Services and for a long time I delayed the release of a full 1.0.0 version to wait for the Leaflet 1.0 release. However after talking to several developers who told me.
+It's what all of you have been waiting for, a stable release of Esri Leaflet! Many, many people I have talked to have loved using Esri Leaflet for building custom apps with ArcGIS Services and for a long time I delayed the release of a full 1.0.0 version until Leaflet's own 1.0 release. But several developers told me this:
 
 > I would love to use Esri Leaflet but I can't use any beta software
 
-I realized that forcing everyone to upgrade to Leaflet 1.0 just to get a stable release of Esri Leaflet wasn't something that a lot of people would want to, need to, or have time to, do. The reality of this set in spurred by the [upcoming Leaflet 1.0 release](http://leafletjs.com/2015/07/01/leaflet-is-alive-and-kicking.html) and Vladimir (@mourner) proclaiming:
+Because of this, I realized that we shouldn't force everyone to upgrade to Leaflet 1.0 just to get a stable release of Esri Leaflet. This was also spurred on by the [upcoming Leaflet 1.0 release](http://leafletjs.com/2015/07/01/leaflet-is-alive-and-kicking.html) and Vladimir (@mourner) proclaiming:
 
 > The latest stable version, 0.7.3, is already perfect
 
-He isn't lying, Leaflet 0.7.3 was released over a year ago and has been stable and extremely bug free. It made sense to provide a stable release of Esri Leaflet for use with Leaflet 0.7.3 So the last few days John Gravois (@jgravois) and I have started to wrap up the last sets of changes to release Esri Leaflet 1.0. Soon we will be releasing 1.0 versions of:
+He isn't lying, Leaflet 0.7.3 was released over a year ago and has been stable and extremely bug free. It made sense to provide a stable release of Esri Leaflet for use with Leaflet 0.7.3 So the last few days John Gravois (@jgravois) and I have started to wrap up the last sets of changes to release Esri Leaflet 1.0. We will also be releasing 1.0 versions of:
 
 * [esri-leaflet](https://github.com/Esri/esri-leaflet)
 * [esri-leaflet-geocoder](https://github.com/Esri/esri-leaflet-geocoder)
@@ -14,7 +14,7 @@ He isn't lying, Leaflet 0.7.3 was released over a year ago and has been stable a
 * [esri-leaflet-clustered-feature-layer](https://github.com/Esri/esri-leaflet-clustered-feature-layer/)
 * [esri-leaflet-gp](https://github.com/jgravois/esri-leaflet-gp)
 
-We will follow up the initial release of these plugins with 1.0.0 releases for other plugins like renderers later.
+The initial release of these plugins will be followed by 1.0.0 releases for other plugins like renderers later.
 
 ### Esri Leaflet and Leaflet 1.0
 
