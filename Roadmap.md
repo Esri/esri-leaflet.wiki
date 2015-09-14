@@ -3,8 +3,8 @@ This roadmap represents what we will be working on (ie. features that are defini
 
 ## 2.0.0 - 2015
 
-Several Beta versions of Esri Leaflet 2.0.0 (which requires a minimum of Leaflet 1.0.0-beta.1) have already been released.
-We will be backporting bug fixes, but not new functionality, into version 1.0.0, (which is compatible with Leaflet 0.7.3)
+* Several Beta versions of Esri Leaflet 2.0.0 (which requires a minimum of Leaflet 1.0.0-beta.1) have already been released.
+* We will be backporting bug fixes, but not new functionality, into version 1.0.0, (which is compatible with Leaflet 0.7.3)
 
 ### Esri Leaflet Routing Plugin - ?
 
