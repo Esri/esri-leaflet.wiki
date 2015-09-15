@@ -145,13 +145,13 @@ The single most common breaking change that developers encounter unexpectedly is
 In Esri Leaflet 0.0.0-beta.x and 1.0.0-rc.x we instantiated `L.esri.FeatureLayer`'s like this:
 ```js
 var myUrl = 'http://services.arcgis.com/uCX../aarcgis/rest/services/yourService/FeatureServer/0';
-L.esri.featureLayer('myUrl');
+L.esri.featureLayer(myUrl);
 ```
 Starting with version 1.0.0 final (and including version 2.0.0 which is compatible with Leaflet's own 1.0.0 version) the constructor should look like this:
 ```js
 var myUrl = 'http://services.arcgis.com/uCX../aarcgis/rest/services/yourService/FeatureServer/0';
 L.esri.featureLayer( { 
-  url:'myUrl'
+  url: myUrl
 });
 ```
 check out the [API reference](http://esri.github.io/esri-leaflet/api-reference/layers/feature-layer.html) for more information.
