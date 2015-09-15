@@ -10,7 +10,7 @@
 * [When will feature "x" get done?](#when-will-feature-x-get-done)
 * [I want to contribute. How can I help?](#i-want-to-contribute-how-can-i-help)
 * [I built something with Esri Leaflet can I show you?](#i-built-something-with-esri-leaflet-can-i-show-you)
-* [I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?](#i-built-a-reusable-component-layer-type-api-wrapper-ui-control-ect-can-i-contribute-it-to-esri-leaflet)
+* [I built a reusable component (layer type, api wrapper, ui control etc...) can I contribute it to Esri Leaflet?](#i-built-a-reusable-component-layer-type-api-wrapper-ui-control-etc-can-i-contribute-it-to-esri-leaflet)
 * [What are the terms of use for Esri map tiles?](#what-are-the-terms-of-use-for-esri-map-tiles)
 * [Which services require authentication?](#which-services-require-authentication)
 * [What are some good Leaflet Plugins?](#what-are-some-good-leaflet-plugins)
@@ -88,7 +88,7 @@ Check out the [contributing guide](https://github.com/Esri/esri-leaflet/blob/mas
 
 Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickarlt), [@geogangster](http://twitter.com/geogangster) or [@esripdx](http://twitter.com/esripdx). You can add your project to the list in the readme too.
 
-### I built a reusable component (layer type, api wrapper, ui control ect...) can I contribute it to Esri Leaflet?
+### I built a reusable component (layer type, api wrapper, ui control etc...) can I contribute it to Esri Leaflet?
 
 It depends if it meets the criteria above. The feature might be a perfect fit in Esri Leaflet core or it may work better as a separate plugin. In general, we are happy to chat about it.  [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is typically the best way to get the discussion started.
 
