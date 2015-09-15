@@ -2,6 +2,7 @@
 * [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
 * [What is the benefit of using Esri Leaflet over using Leaflet all by itself?](#why-use-esri-leaflet)
 * [What are the goals of Esri Leaflet?](#what-are-the-goals-of-esri-leaflet)
+* [Can I use Esri Leaflet with Leaflet Version 1.0.0-beta1?](#can-i-use-esri-leaflet-with-leaflet-version-1.0.0-beta.1?)
 * [How do you decide what features get included in Esri Leaflet?](#how-do-you-decide-what-features-get-included-in-esri-leaflet)
 * [I have an idea! What should I do?](#i-have-an-idea-what-should-i-do)
 * [When will you support "x"?](#when-will-you-support-x)
@@ -15,7 +16,7 @@
 * [What are some good Leaflet Plugins?](#what-are-some-good-leaflet-plugins)
 * [What browsers does Esri Leaflet support?](#what-browsers-does-esri-leaflet-support)
 * [What versions of ArcGIS Server does Esri Leaflet support?](#what-versions-of-arcgis-server-does-esri-leaflet-support)
-
+* [Upgrading the version of Esri Leaflet used in my app broke everything!](upgrading-the-version-of-esri-leaflet-used-in-my-app-broke-everything!)
 ### What is Esri Leaflet?
 
 Esri Leaflet is a series of API plugins for the open-source javascript mapping library [Leaflet](http://leafletjs.com/).  It is *not* a fork/improvement/replacement for Leaflet, but rather additional code aimed at making it convenient, intuitive (and even pleasurable!) to mashup data and services from ArcGIS Server and ArcGIS Online in Leaflet applications.
@@ -40,6 +41,13 @@ Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online se
 * Provide a solid core of utilities that can be used to help developers integrate ArcGIS Services into Leaflet
 * Foster an ecosystem of plugins for consuming Esri and ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
 * Provide wrappers for common tasks like visualizing and querying feature services.
+
+### Can I use Esri Leaflet with Leaflet Version 1.0.0-beta1?
+
+Yes! version [2.0.x](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version 1.0.0.  
+
+If you'd like to continue building applications that target Leaflet 0.7.3, please use Esri Leaflet [1.0.0](https://github.com/Esri/esri-leaflet/releases/tag/v1.0.0).
+
 
 ### How do you decide what features get included in Esri Leaflet?
 
@@ -128,3 +136,21 @@ In general Esri Leaflet supports any version of ArcGIS Sever that is not retired
 If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server]() or set the `useCORS` option to `false` when using Esri Leaflet.
 
 ArcGIS Server 9.3 is not supported. There are known bugs with `L.esri.DynamicMapLayer`.
+
+### Upgrading the version of Esri Leaflet used in my app broke everything!
+
+The single most common breaking change that developers encounter unexpectedly is our move from expecting the urls of ArcGIS Services to be provided as a string in `Service`, `Task` and `Layer` constructors to providing them within an options object.
+
+In Esri Leaflet 0.0.0-beta.x and 1.0.0-rc.x we instantiated `L.esri.FeatureLayer`'s like this:
+```js
+var myUrl = 'http://services.arcgis.com/uCX../aarcgis/rest/services/yourService/FeatureServer/0
+L.esri.featureLayer('myUrl');
+```
+Starting with version 1.0.0 final (and including version 2.0.0 which is compatible with Leaflet's own 1.0.0 version) the constructor should look like this:
+```js
+var myUrl = 'http://services.arcgis.com/uCX../aarcgis/rest/services/yourService/FeatureServer/0
+L.esri.featureLayer( { 
+  url:'myUrl'
+});
+```
+check out the [API reference](http://esri.github.io/esri-leaflet/api-reference/layers/feature-layer.html) for more information.
