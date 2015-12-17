@@ -20,35 +20,34 @@
 
 ### What is Esri Leaflet?
 
-Esri Leaflet is a series of API plugins for the open-source javascript mapping library [Leaflet](http://leafletjs.com/).  It is *not* a fork/improvement/replacement for Leaflet, but rather additional code aimed at making it convenient, intuitive (and even pleasurable!) to mashup data and services from ArcGIS Server and ArcGIS Online in Leaflet applications.
+Esri Leaflet is a collection of API plugins for the open-source javascript mapping library [Leaflet](http://leafletjs.com/).  It is *not* a fork/improvement/replacement for Leaflet, but rather additional code aimed at making it convenient, intuitive (and even pleasurable!) to mashup data and services from ArcGIS Server and ArcGIS Online in Leaflet applications.
  
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
-Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the JS API in terms of covering all use cases and services that ArcGIS provides. Esri Leaflet only provides the most commonly used pieces of the ArcGIS Platform and makes them easily available in Leaflet.
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the JSAPI and does not provide coverage for all use cases and services that the ArcGIS platform provides. Esri Leaflet only concerns itself with the most commonly used pieces of the platform, aiming to make them more easily accessible in Leaflet.
 
-If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet [checkout this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of this talk being given at the Esri Dev Summit 2014
+If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet check out [this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of the talk given at the 2014 Esri Developer Summit.
 
-Because of Leaflet's rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to fill some of the features that are not implemented by Esri Leaflet. A list of good plugins can be found [in this FAQ](#what-are-some-good-leaflet-plugins) as well as the full [Leaflet plugin list](http://leafletjs.com/plugins.html).
+Because of Leaflet's rich plugin ecosystem Esri Leaflet users can leverage Leaflet plugins to accent some of the features that are not implemented by Esri Leaflet. A list of good plugins can be found [in this FAQ](#what-are-some-good-leaflet-plugins) as well as the full [Leaflet plugin list](http://leafletjs.com/plugins.html).
 
 ### Why use Esri Leaflet?
 
 Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online services into Leaflet applications.  We see two different primary use cases for the plugins that we've created.
 * Esri Leaflet is a great choice for developers who are excited about Leaflet and want to incorporate live authoritative content from government agencies and other organizations instead of relying on [ETL](http://en.wikipedia.org/wiki/Extract,_transform,_load) (followed by republishing static/duplicative content).
-* Because Esri offers [low cost hosting](https://developers.arcgis.com/en/credits/) which makes it simple to publish feature services that emit native GeoJSON, Esri Leaflet also provides a viable alternative to developers who love Leaflet and prefer to skip maintaining a PostGIS instance and writing their own services to execute spatial queries.
+* Because Esri offers [rock bottom pricing](https://developers.arcgis.com/en/credits/) for hosting spatial data in the cloud that can interpret spatial queries and emit GeoJSON, we hope that Esri Leaflet also provides an appealing alternative to developers who love Leaflet and prefer to skip maintaining a PostGIS instance and writing their own services to execute spatial queries.
 
 ### What are the goals of Esri Leaflet?
 
-* Provide small reusable components for consuming Esri and ArcGIS services in Leaflet.
-* Provide a solid core of utilities that can be used to help developers integrate ArcGIS Services into Leaflet
-* Foster an ecosystem of plugins for consuming Esri and ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
+* To provide small reusable components for consuming Esri and ArcGIS services in Leaflet.
+* To provide a solid core of utilities that can be used to help developers integrate ArcGIS Services into Leaflet
+* Foster an ecosystem of plugins for consuming ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
 * Provide wrappers for common tasks like visualizing and querying feature services.
 
-### Can I use Esri Leaflet with Leaflet Version 1.0.0-beta1?
+### Can I use Esri Leaflet with Leaflet Version 1.0.0 beta?
 
 Yes! version [2.0.x](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version 1.0.0.  
 
 If you'd like to continue building applications that target Leaflet 0.7.3, please use Esri Leaflet [1.0.0](https://github.com/Esri/esri-leaflet/releases/tag/v1.0.0).
-
 
 ### How do you decide what features get included in Esri Leaflet?
 
@@ -60,7 +59,7 @@ If you'd like to continue building applications that target Leaflet 0.7.3, pleas
 
 Features are also sometimes built out as separate plugins that rely on the Esri Leaflet Core. The [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
 
-If a feature looks like it would be beneficial but might impact the size of the library or require a significant increase in complexity it might work better as a plugin.
+If a feature looks like it would be beneficial, but might impact the size of the library or require a significant increase in complexity, it might work better as a plugin.
 
 ### I have an idea! What should I do?
 
