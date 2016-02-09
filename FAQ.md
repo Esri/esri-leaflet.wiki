@@ -113,7 +113,7 @@ Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/
 
 * [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - Drawing handlers for Leaflet shapes.
 * [Leaflet.label](https://github.com/Leaflet/Leaflet.label) - Add static text labels to the map, markers and shapes.
-* [Proj4Leafelt](https://github.com/kartena/Proj4Leaflet) - Use proj4js to handle a wide variety of spatial references.
+* [Proj4Leaflet](https://github.com/kartena/Proj4Leaflet) - Use proj4js to handle a wide variety of spatial references.
 * [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen) - Take a map full screen using the new HTML 5 fullscreen APIs.
 * [Leaflet.zoomslider](http://kartena.github.io/Leaflet.zoomslider/) - A zoom slider control.
 * [Leaflet.Pancontrol](http://kartena.github.io/Leaflet.Pancontrol/) - A control for panning the map.
@@ -127,15 +127,15 @@ Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/
 
 ### What browsers does Esri Leaflet support?
 
-Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/features.html with the exception of Internet Explorer 7. If you need IE 7 support please use the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/).
+Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/features.html with the exception of Internet Explorer 7. If you need IE7 support please use the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/).
 
 ### What versions of ArcGIS Server does Esri Leaflet support?
 
-In general Esri Leaflet supports any version of ArcGIS Sever that is not retired. You can see if you version of ArcGIS Server is supported in [this support lifecycle document](http://downloads.esri.com/support/product%20life%20cycle/server_gis/ArcGISServer_PLC.pdf).
+In general Esri Leaflet supports any version of ArcGIS Sever that is not retired. You can see if a version of ArcGIS Server is supported in [this support lifecycle document](http://downloads.esri.com/support/product%20life%20cycle/server_gis/ArcGISServer_PLC.pdf).
 
-If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server]() or set the `useCORS` option to `false` when using Esri Leaflet.
+If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server](http://enable-cors.org/) or set the `useCORS` option to `false` when using Esri Leaflet.
 
-ArcGIS Server 9.3 is not supported. There are known bugs with `L.esri.DynamicMapLayer`.
+ArcGIS Server 9.3 is **not** supported. There are known bugs with `L.esri.DynamicMapLayer`.
 
 ### Upgrading the version of Esri Leaflet used in my app broke everything!
 
