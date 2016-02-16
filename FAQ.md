@@ -97,13 +97,13 @@ The terms of use are available here in a [plain english version](https://develop
 
 ### Which services require authentication?
 
-Premium Esri services like [Directions](https://developers.arcgis.com/en/features/directions/), [Geoenrichemnt](https://developers.arcgis.com/en/features/geo-enrichment/), and [Spatial Analysis](http://www.arcgis.com/features/features-spatial-analysis.html) all require authentication.
+Premium Esri services like [Directions](https://developers.arcgis.com/en/features/directions/), [Geoenrichment](https://developers.arcgis.com/en/features/geo-enrichment/), and [Spatial Analysis](http://www.arcgis.com/features/features-spatial-analysis.html) all require authentication.
 
-Esri Basemaps are free to use and do not require authentication. You can learn more about limits on the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
+Esri Basemaps are free to use and do not require authentication. You can learn more about limits in the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
 
-Geocoding is free to use within monthly limits but if you need to persist results in your own system you must authenticate with the service when making requests. More information about this is available in the [Esri Leaflet Geocoder summary](https://github.com/Esri/esri-leaflet-geocoder#terms-and-conditions)
+Geocoding is free to use (within monthly limits).  If you need to persist results in your own system you must authenticate with the service when making requests. More information about this is available in the [Esri Leaflet Geocoder summary](https://github.com/Esri/esri-leaflet-geocoder#terms-and-conditions)
 
-Authentication is also required if you want to use private services from your ArcGIS Online account (services that have not been shared publicly).
+Authentication is also required if you want to use ArcGIS Online services that have not been shared publicly.
 
 Learn more about getting [tokens and authentication](https://developers.arcgis.com/authentication/index.html).
 
