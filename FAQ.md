@@ -7,7 +7,6 @@
 * [I have an idea! What should I do?](#i-have-an-idea-what-should-i-do)
 * [When will you support "x"?](#when-will-you-support-x)
 * [Can you implement feature "x"?](#can-you-implement-feature-x)
-* [When will feature "x" get done?](#when-will-feature-x-get-done)
 * [I want to contribute. How can I help?](#i-want-to-contribute-how-can-i-help)
 * [I built something with Esri Leaflet can I show you?](#i-built-something-with-esri-leaflet-can-i-show-you)
 * [I built a reusable component (layer type, api wrapper, ui control etc...) can I contribute it to Esri Leaflet?](#i-built-a-reusable-component-layer-type-api-wrapper-ui-control-etc-can-i-contribute-it-to-esri-leaflet)
@@ -67,17 +66,13 @@ Please [file an issue](https://github.com/Esri/esri-leaflet/issues?state=open). 
 
 ### When will you support "x"?
 
-Depends on what "x" is. There might already be work being done on the feature an issue filed to include the feature in the [issue tracker](https://github.com/Esri/esri-leaflet/issues). The feature might be a [good candidate for a plugin](https://github.com/Esri/esri-leaflet/issues?labels=Plugin+Canidate&page=1&state=open) or [on the roadmap](https://github.com/Esri/esri-leaflet/wiki/API-and-Plugin-Roadmap) for a future version.
+Depends on what "x" is. Esri Leaflet is not maintained by a dedicated team within Esri, but rather is a community supported project, so we make no guarantees regarding the availability of individual features and offer no development roadmap or product lifecycle to support planning.  In general, we are happy to receive suggestions.  Please first check to see whether an issue has already been filed to request inclusion of the feature in the [issue tracker](https://github.com/Esri/esri-leaflet/issues). Alternatively, the feature might be a [good candidate for a plugin](https://github.com/Esri/esri-leaflet/issues?labels=Plugin+Canidate&page=1&state=open).
 
-Esri Leaflet also provides generic helper methods for [making requests to ArcGIS REST APIS](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/utils.html) that can be used by Leaflet. These methods can be combined to support a wide variety of service with a little work.
+Esri Leaflet provides generic helper methods for [making requests to ArcGIS REST APIS](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/utils.html) that can be used by Leaflet. These methods can be combined to support a wide variety of services with a extra work.
 
 ### Can you implement feature "x"?
 
 It depends if it meets the above criteria for if a feature should be included. [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is a great way to get a discussion started.
-
-### When will feature "x" get done?
-
-You can [check the roadmap](https://github.com/Esri/esri-leaflet/wiki/API-and-Plugin-Roadmap) or the [milestones](https://github.com/Esri/esri-leaflet/issues/milestones) to see when features and releases are planned.
 
 ### I want to contribute. How can I help?
 
