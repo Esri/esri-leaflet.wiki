@@ -126,7 +126,7 @@ Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/features
 
 ### What versions of ArcGIS Server does Esri Leaflet support?
 
-In general Esri Leaflet supports any version of ArcGIS Sever that is not retired. You can see if a version of ArcGIS Server is supported in [this support lifecycle document](http://downloads.esri.com/support/product%20life%20cycle/server_gis/ArcGISServer_PLC.pdf).
+In general Esri Leaflet supports any version of ArcGIS Server that is not retired. You can see if a version of ArcGIS Server is supported in [this support lifecycle document](http://downloads.esri.com/support/product%20life%20cycle/server_gis/ArcGISServer_PLC.pdf).
 
 If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server](http://enable-cors.org/) or set the `useCORS` option to `false` when using Esri Leaflet.
 
@@ -138,12 +138,12 @@ The single most common breaking change that developers encounter unexpectedly is
 
 In Esri Leaflet 0.0.0-beta.x and 1.0.0-rc.x we instantiated `L.esri.FeatureLayer`'s like this:
 ```js
-var myUrl = 'http://services.arcgis.com/uCX../aarcgis/rest/services/yourService/FeatureServer/0';
+var myUrl = 'http://services.arcgis.com/uCX../arcgis/rest/services/yourService/FeatureServer/0';
 L.esri.featureLayer(myUrl);
 ```
 Starting with version 1.0.0 final (and including version 2.0.0 which is compatible with Leaflet's own 1.0.0 version) the constructor should look like this:
 ```js
-var myUrl = 'http://services.arcgis.com/uCX../aarcgis/rest/services/yourService/FeatureServer/0';
+var myUrl = 'http://services.arcgis.com/uCX../arcgis/rest/services/yourService/FeatureServer/0';
 L.esri.featureLayer( { 
   url: myUrl
 });
