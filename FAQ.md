@@ -46,7 +46,7 @@ Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online se
 
 Yes! version [`2.0.x`](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version `1.0.0`.  
 
-If you'd like to continue building applications that target Leaflet `0.7.x`, please use Esri Leaflet [`1.0.x`](https://github.com/Esri/esri-leaflet/releases/tag/v1.0.0).
+If you'd like to continue building applications that target Leaflet `0.7.x`, please use Esri Leaflet [`1.0.x`](https://github.com/Esri/esri-leaflet/releases).
 
 ### How do you decide what features get included in Esri Leaflet?
 
@@ -56,7 +56,7 @@ If you'd like to continue building applications that target Leaflet `0.7.x`, ple
 * How much work will it be to implement the feature?
 * Are there multiple people who need or are suggesting the feature?
 
-Features are also sometimes built out as separate plugins that rely on the Esri Leaflet Core. The [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
+Features are also sometimes built out as separate plugins that rely on Esri Leaflet Core. The [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is one such plugin. 
 
 If a feature looks like it would be beneficial, but might impact the size of the library or require a significant increase in complexity, it might work better as a plugin.
 
