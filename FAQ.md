@@ -44,9 +44,9 @@ Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online se
 
 ### Can I use Esri Leaflet with Leaflet Version 1.0.0 beta?
 
-Yes! version [2.0.x](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version 1.0.0.  
+Yes! version [`2.0.x`](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version `1.0.0`.  
 
-If you'd like to continue building applications that target Leaflet 0.7.3, please use Esri Leaflet [1.0.0](https://github.com/Esri/esri-leaflet/releases/tag/v1.0.0).
+If you'd like to continue building applications that target Leaflet `0.7.x`, please use Esri Leaflet [`1.0.x`](https://github.com/Esri/esri-leaflet/releases/tag/v1.0.0).
 
 ### How do you decide what features get included in Esri Leaflet?
 
