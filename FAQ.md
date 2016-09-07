@@ -1,3 +1,4 @@
+* [What are the terms of use for Esri map tiles?](https://github.com/esri/esri-leaflet#terms)
 * [What exactly is Esri Leaflet?  Is it a replacement for Leaflet?](#what-is-esri-leaflet)
 * [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
 * [What is the benefit of using Esri Leaflet over using Leaflet all by itself?](#why-use-esri-leaflet)
@@ -85,10 +86,6 @@ Absolutely! Share it on twitter with [@patrickarlt](http://twitter.com/patrickar
 ### I built a reusable component (layer type, api wrapper, ui control etc...) can I contribute it to Esri Leaflet?
 
 It depends if it meets the criteria above. The feature might be a perfect fit in Esri Leaflet core or it may work better as a separate plugin. In general, we are happy to chat about it.  [Filing an issue](https://github.com/Esri/esri-leaflet/issues?state=open) is typically the best way to get the discussion started.
-
-### What are the terms of use for Esri map tiles?
-
-The terms of use are available here in a [plain english version](https://developers.arcgis.com/en/terms/). There is also a [FAQ](https://developers.arcgis.com/en/terms/faq/) that covers many common questions, including some pertaining to consuming tiles.
 
 ### Which services require authentication?
 
