@@ -3,7 +3,7 @@
 * [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
 * [What is the benefit of using Esri Leaflet over using Leaflet all by itself?](#why-use-esri-leaflet)
 * [What are the goals of Esri Leaflet?](#what-are-the-goals-of-esri-leaflet)
-* [Can I use Esri Leaflet with Leaflet Version 1.0.0-beta1?](#can-i-use-esri-leaflet-with-leaflet-version-100-beta1)
+* [Can I use Esri Leaflet with Leaflet Version 1.0.0?](#can-i-use-esri-leaflet-with-leaflet-version-100)
 * [How do you decide what features get included in Esri Leaflet?](#how-do-you-decide-what-features-get-included-in-esri-leaflet)
 * [I have an idea! What should I do?](#i-have-an-idea-what-should-i-do)
 * [When will you support "x"?](#when-will-you-support-x)
@@ -43,9 +43,9 @@ Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online se
 * Foster an ecosystem of plugins for consuming ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
 * Provide wrappers for common tasks like visualizing and querying feature services.
 
-### Can I use Esri Leaflet with Leaflet Version 1.0.0 beta?
+### Can I use Esri Leaflet with Leaflet Version 1.0.x?
 
-Yes! version [`2.0.x`](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version `1.0.0`.  
+Yes! version [`2.0.x`](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version `1.0.x`.  
 
 If you'd like to continue building applications that target Leaflet `0.7.x`, please use Esri Leaflet [`1.0.x`](https://github.com/Esri/esri-leaflet/releases).
 
