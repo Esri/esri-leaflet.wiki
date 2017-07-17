@@ -17,6 +17,7 @@
 * [What browsers does Esri Leaflet support?](#what-browsers-does-esri-leaflet-support)
 * [What versions of ArcGIS Server does Esri Leaflet support?](#what-versions-of-arcgis-server-does-esri-leaflet-support)
 * [Upgrading the version of Esri Leaflet used in my app broke everything!](#upgrading-the-version-of-esri-leaflet-used-in-my-app-broke-everything)
+* [Does Esri Leaflet support IE 'compatibility mode'?](#compatibility-mode)
 
 ### What is Esri Leaflet?
 
@@ -146,3 +147,7 @@ L.esri.featureLayer( {
 });
 ```
 check out the [API reference](http://esri.github.io/esri-leaflet/api-reference/layers/feature-layer.html) for more information.
+
+### Compatibility Mode
+
+Esri Leaflet does **not** work when IE<=11 compatibility mode is enabled. see [this issue](https://github.com/Esri/esri-leaflet/issues/972) for more info.
