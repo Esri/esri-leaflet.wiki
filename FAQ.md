@@ -18,6 +18,7 @@
 * [What versions of ArcGIS Server does Esri Leaflet support?](#what-versions-of-arcgis-server-does-esri-leaflet-support)
 * [Upgrading the version of Esri Leaflet used in my app broke everything!](#upgrading-the-version-of-esri-leaflet-used-in-my-app-broke-everything)
 * [Does Esri Leaflet support IE 'compatibility mode'?](#compatibility-mode)
+* I'm into TypeScript, but Esri Leaflet seems to be a vanilla JS thing. Can I find typings somewhere?](#typescript-typings)
 
 ### What is Esri Leaflet?
 
@@ -151,3 +152,7 @@ check out the [API reference](http://esri.github.io/esri-leaflet/api-reference/l
 ### Compatibility Mode
 
 Esri Leaflet does **not** work when IE<=11 compatibility mode is enabled. see [this issue](https://github.com/Esri/esri-leaflet/issues/972) for more info.
+
+### TypeScript Typings
+
+Esri Leaflet isn't a native TypeScript project, but typings can be found in [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/17864). Thank you @strajuser for this contribution!
