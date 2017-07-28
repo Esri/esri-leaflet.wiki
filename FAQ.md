@@ -18,7 +18,7 @@
 * [What versions of ArcGIS Server does Esri Leaflet support?](#what-versions-of-arcgis-server-does-esri-leaflet-support)
 * [Upgrading the version of Esri Leaflet used in my app broke everything!](#upgrading-the-version-of-esri-leaflet-used-in-my-app-broke-everything)
 * [Does Esri Leaflet support IE 'compatibility mode'?](#compatibility-mode)
-* I'm into TypeScript, but Esri Leaflet seems to be a vanilla JS thing. Can I find typings somewhere?](#typescript-typings)
+* [I'm into TypeScript, but Esri Leaflet seems to be a vanilla JS thing. Can I find typings somewhere?](#typescript-typings)
 
 ### What is Esri Leaflet?
 
