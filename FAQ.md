@@ -121,7 +121,7 @@ Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/
 
 ### What browsers does Esri Leaflet support?
 
-Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/features.html with the exception of Internet Explorer 7. If you need IE7 support please use the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/).
+Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/#features with the exception of Internet Explorer 7.
 
 ### What versions of ArcGIS Server does Esri Leaflet support?
 
