@@ -125,7 +125,7 @@ Esri Leaflet supports the same browsers as Leaflet http://leafletjs.com/#feature
 
 ### What versions of ArcGIS Server does Esri Leaflet support?
 
-In general Esri Leaflet supports any version of ArcGIS Server that is not retired. You can see if a version of ArcGIS Server is supported in [this support lifecycle document](http://downloads.esri.com/support/product%20life%20cycle/server_gis/ArcGISServer_PLC.pdf).
+In general Esri Leaflet supports any version of ArcGIS Server that is not retired. You can see if a version of ArcGIS Server is supported on [the Product Life Cycle page](http://support.esri.com/en/Products/Enterprise/arcgis-server/ArcGIS-GIS-Server/10-5-1#product-support).
 
 If you server is not setup for CORS (pre 10.1) you will either need to [setup CORS on your server](http://enable-cors.org/) or set the `useCORS` option to `false` when using Esri Leaflet.
 
