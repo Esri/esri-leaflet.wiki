@@ -19,6 +19,7 @@
 * [Upgrading the version of Esri Leaflet used in my app broke everything!](#upgrading-the-version-of-esri-leaflet-used-in-my-app-broke-everything)
 * [Does Esri Leaflet support IE 'compatibility mode'?](#compatibility-mode)
 * [I'm into TypeScript, but Esri Leaflet seems to be a vanilla JS thing. Can I find typings somewhere?](#typescript-typings)
+* [When _exactly_ do I need to use a paid Esri developer account to deploy to production?](#deployment-plan)
 
 ### What is Esri Leaflet?
 
@@ -156,3 +157,7 @@ Esri Leaflet does **not** work when IE<=11 compatibility mode is enabled. see [t
 ### TypeScript Typings
 
 Esri Leaflet isn't a native TypeScript project, but typings can be found in [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/17864). Thank you @strajuser for this contribution!
+
+### Deployment Plan
+
+A paid ArcGIS Online deployment plan is only required for revenue generating applications and applications for commercial/government use. Developers building government applications that consume [open data](http://www.esri.com/software/arcgis/arcgisonline/arcgis-open-data) are _not_ obligated to purchase a deployment plan of their own if the services they consume were published using a paid ArcGIS Online subscription.
