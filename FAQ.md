@@ -3,7 +3,7 @@
 * [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
 * [What is the benefit of using Esri Leaflet over using Leaflet all by itself?](#why-use-esri-leaflet)
 * [What are the goals of Esri Leaflet?](#what-are-the-goals-of-esri-leaflet)
-* [Can I use Esri Leaflet with Leaflet Version 1.0.x?](#can-i-use-esri-leaflet-with-leaflet-version-10x)
+* [Can I use Esri Leaflet with Leaflet Version 1.x?](#can-i-use-esri-leaflet-with-leaflet-version-10x)
 * [How do you decide what features get included in Esri Leaflet?](#how-do-you-decide-what-features-get-included-in-esri-leaflet)
 * [I have an idea! What should I do?](#i-have-an-idea-what-should-i-do)
 * [When will you support "x"?](#when-will-you-support-x)
@@ -46,11 +46,11 @@ Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online se
 * Foster an ecosystem of plugins for consuming ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
 * Provide wrappers for common tasks like visualizing and querying feature services.
 
-### Can I use Esri Leaflet with Leaflet Version 1.0.x?
+### Can I use Esri Leaflet with Leaflet Version 1.x?
 
-Yes! version [`2.0.x`](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version `1.0.x`.  
+Yes! version [`2.x`](https://github.com/Esri/esri-leaflet/releases) of Esri Leaflet is compatible with Leaflet version `1.x`.  
 
-If you'd like to continue building applications that target Leaflet `0.7.x`, please use Esri Leaflet [`1.0.x`](https://github.com/Esri/esri-leaflet/releases).
+If you'd like to continue building applications that target Leaflet `0.7.x`, please use Esri Leaflet [`1.x`](https://github.com/Esri/esri-leaflet/releases).
 
 ### How do you decide what features get included in Esri Leaflet?
 
@@ -72,7 +72,7 @@ Please [file an issue](https://github.com/Esri/esri-leaflet/issues?state=open). 
 
 Depends on what "x" is. Esri Leaflet is not maintained by a dedicated team within Esri, but rather is a community supported project, so we make no guarantees regarding the availability of individual features and offer no development roadmap or product lifecycle to support planning.  In general, we are happy to receive suggestions.  Please first check to see whether an issue has already been filed to request inclusion of the feature in the [issue tracker](https://github.com/Esri/esri-leaflet/issues). Alternatively, the feature might be a [good candidate for a plugin](https://github.com/Esri/esri-leaflet/issues?labels=Plugin+Candidate&page=1&state=open).
 
-Esri Leaflet provides generic helper methods for [making requests to ArcGIS REST APIS](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/utils.html) that can be used by Leaflet. These methods can be combined to support a wide variety of services with a extra work.
+Esri Leaflet provides generic helper methods for [making requests to ArcGIS REST APIS](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/utils.html) that can be used by Leaflet. These methods can be combined to support a wide variety of services with some extra work.
 
 ### Can you implement feature "x"?
 
@@ -141,7 +141,7 @@ In Esri Leaflet 0.0.0-beta.x and 1.0.0-rc.x we instantiated `L.esri.FeatureLayer
 var myUrl = 'http://services.arcgis.com/uCX../arcgis/rest/services/yourService/FeatureServer/0';
 L.esri.featureLayer(myUrl);
 ```
-Starting with version 1.0.0 final (and including version 2.0.0 which is compatible with Leaflet's own 1.0.0 version) the constructor should look like this:
+Starting with version 1.0.0 final (and including version 2.0.0 which is compatible with Leaflet's own 1.x version) the constructor should look like this:
 ```js
 var myUrl = 'http://services.arcgis.com/uCX../arcgis/rest/services/yourService/FeatureServer/0';
 L.esri.featureLayer( { 
