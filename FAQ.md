@@ -72,7 +72,7 @@ Please [file an issue](https://github.com/Esri/esri-leaflet/issues?state=open). 
 
 Depends on what "x" is. Esri Leaflet is not maintained by a dedicated team within Esri, but rather is a community supported project, so we make no guarantees regarding the availability of individual features and offer no development roadmap or product lifecycle to support planning.  In general, we are happy to receive suggestions.  Please first check to see whether an issue has already been filed to request inclusion of the feature in the [issue tracker](https://github.com/Esri/esri-leaflet/issues). Alternatively, the feature might be a [good candidate for a plugin](https://github.com/Esri/esri-leaflet/issues?labels=Plugin+Candidate&page=1&state=open).
 
-Esri Leaflet provides generic helper methods for [making requests to ArcGIS REST APIS](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/utils.html) that can be used by Leaflet. These methods can be combined to support a wide variety of services with some extra work.
+Esri Leaflet provides generic helper methods for [making requests to ArcGIS REST APIS](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/util.html) that can be used by Leaflet. These methods can be combined to support a wide variety of services with some extra work.
 
 ### Can you implement feature "x"?
 
