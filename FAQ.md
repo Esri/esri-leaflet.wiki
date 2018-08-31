@@ -27,7 +27,7 @@ Esri Leaflet is a collection of API plugins for the open-source javascript mappi
  
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
-Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the JSAPI and does not provide coverage for all use cases and services that the ArcGIS platform provides. Esri Leaflet only concerns itself with the most commonly used pieces of the platform, aiming to make them more easily accessible in Leaflet.
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the ArcGIS API for JavaScript and does not provide coverage for all use cases and services that the ArcGIS platform provides. Esri Leaflet only concerns itself with the most commonly used pieces of the platform, aiming to make them more easily accessible in Leaflet. Esri Leaflet will not ever support [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API), 3D scenes or map rotation.
 
 If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet check out [this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](http://video.esri.com/watch/3295/using-esri-leaflet-to-create-lightweight_dash_modular-web-maps) of the talk given at the 2014 Esri Developer Summit.
 
