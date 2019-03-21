@@ -108,8 +108,6 @@ Learn more about getting [tokens and authentication](https://developers.arcgis.c
 
 Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/plugins.html).
 
-* [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - Drawing handlers for Leaflet shapes.
-* [Leaflet.label](https://github.com/Leaflet/Leaflet.label) - Add static text labels to the map, markers and shapes.
 * [Proj4Leaflet](https://github.com/kartena/Proj4Leaflet) - Use proj4js to handle a wide variety of spatial references.
 * [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen) - Take a map full screen using the new HTML 5 fullscreen APIs.
 * [Leaflet.zoomslider](http://kartena.github.io/Leaflet.zoomslider/) - A zoom slider control.
