@@ -19,15 +19,14 @@
 * [Upgrading the version of Esri Leaflet used in my app broke everything!](#upgrading-the-version-of-esri-leaflet-used-in-my-app-broke-everything)
 * [Does Esri Leaflet support IE 'compatibility mode'?](#compatibility-mode)
 * [I'm into TypeScript, but Esri Leaflet seems to be a vanilla JS thing. Can I find typings somewhere?](#typescript-typings)
-* [When _exactly_ do I need to use a paid Esri developer account to deploy to production?](#deployment-plan)
 
 ### What is Esri Leaflet?
 
-Esri Leaflet is a collection of API plugins for the open-source javascript mapping library [Leaflet](http://leafletjs.com/).  It is *not* a fork/improvement/replacement for Leaflet, but rather additional code aimed at making it convenient, intuitive (and even pleasurable!) to mashup data and services from ArcGIS Server and ArcGIS Online in Leaflet applications.
+Esri Leaflet is a collection of API plugins for the open-source javascript mapping library [Leaflet](http://leafletjs.com/).  It is *not* a fork/improvement/replacement for Leaflet, but rather additional code aimed at making it convenient, intuitive (and even pleasurable!) to mashup data and ArcGIS location services in Leaflet applications.
  
 ### Will Esri Leaflet replace the ArcGIS API for JavaScript?
 
-Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the ArcGIS API for JavaScript and does not provide coverage for all use cases and services that the ArcGIS platform provides. Esri Leaflet only concerns itself with the most commonly used pieces of the platform, aiming to make them more easily accessible in Leaflet. Esri Leaflet will not ever support [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API), 3D scenes or map rotation.
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the ArcGIS API for JavaScript and does not provide coverage for all use cases and services that ArcGIS provides. Esri Leaflet only concerns itself with the most commonly used pieces, aiming to make them more easily accessible in Leaflet. Esri Leaflet does not support [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API), 3D scenes or map rotation.
 
 While the project is open source, we have no plans to expand the surface area of this API beyond what is already present. This means that you should only choose Esri Leaflet for a project if the current (and future) requirements are already covered. If you're drawn to Leaflet because it plays nice with your JavaScript bundler/loader/framework of choice, check out [`esri-loader`](https://github.com/esri/esri-loader) and the [`arcgis-webpack-plugin`](https://github.com/Esri/arcgis-webpack-plugin).
 
@@ -35,17 +34,18 @@ If you are interested in a comparison of the ArcGIS API for Javascript and Esri 
 
 ### Why use Esri Leaflet?
 
-Esri Leaflet greatly simplifies incorporating ArcGIS Server and ArcGIS Online services into Leaflet applications.  We see two different primary use cases for the plugins that we've created.
+Esri Leaflet greatly simplifies incorporating ArcGIS services into Leaflet applications.  We see two different primary use cases for the plugins that we've created.
+
 * Esri Leaflet is a great choice for developers who are excited about Leaflet and want to incorporate live authoritative content from government agencies and other organizations instead of relying on [ETL](http://en.wikipedia.org/wiki/Extract,_transform,_load) (followed by republishing static/duplicative content).
-* Because Esri offers [rock bottom pricing](https://developers.arcgis.com/en/credits/) for hosting spatial data in the cloud that can interpret spatial queries and emit GeoJSON, we hope that Esri Leaflet also provides an appealing alternative to developers who love Leaflet and prefer to skip maintaining a PostGIS instance and writing their own services to execute spatial queries.
+* Because Esri offers [rock bottom pricing](https://developers.arcgis.com/pricing/) for hosting spatial data in the cloud that can interpret spatial queries and emit GeoJSON, we hope that Esri Leaflet also provides an appealing alternative to developers who love Leaflet and prefer to skip maintaining a PostGIS instance and writing their own services to execute spatial queries.
 
 Because of Leaflet's rich plugin ecosystem Esri Leaflet users can also leverage Leaflet plugins to accent some of the features that are not implemented by Esri Leaflet. A list of good plugins can be found [in this FAQ](#what-are-some-good-leaflet-plugins) as well as the full [Leaflet plugin list](http://leafletjs.com/plugins.html).
 
 ### What are the goals of Esri Leaflet?
 
-* To provide small reusable components for consuming Esri and ArcGIS services in Leaflet.
-* To provide a solid core of utilities that can be used to help developers integrate ArcGIS Services into Leaflet
-* Foster an ecosystem of plugins for consuming ArcGIS services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
+* To provide small reusable components for consuming ArcGIS location services in Leaflet.
+* To provide a solid core of utilities that can be used to help developers integrate ArcGIS location services into Leaflet
+* Foster an ecosystem of plugins for consuming ArcGIS location services in Leaflet. [Esri Leaflet Geocoder](https://github.com/Esri/esri-leaflet-geocoder) is the first.
 * Provide wrappers for common tasks like visualizing and querying feature services.
 
 ### Can I use Esri Leaflet with Leaflet Version 1.x?
@@ -72,7 +72,7 @@ Please [file an issue](https://github.com/Esri/esri-leaflet/issues?state=open). 
 
 ### When will you support "x"?
 
-Depends on what "x" is. Esri Leaflet is not maintained by a dedicated team within Esri, but rather is a community supported project, so we make no guarantees regarding the availability of individual features and offer no development roadmap or product lifecycle to support planning.  In general, we are happy to receive suggestions.  Please first check to see whether an issue has already been filed to request inclusion of the feature in the [issue tracker](https://github.com/Esri/esri-leaflet/issues). Alternatively, the feature might be a [good candidate for a plugin](https://github.com/Esri/esri-leaflet/issues?labels=Plugin+Candidate&page=1&state=open).
+Depends on what "x" is. While Esri Leaflet is maintained by Esri staff there isn't enough time to impliment every new feature, so we make no guarantees regarding the availability of individual features and offer no development roadmap or product lifecycle to support planning.  In general, we are happy to receive suggestions.  Please first check to see whether an issue has already been filed to request inclusion of the feature in the [issue tracker](https://github.com/Esri/esri-leaflet/issues). Alternatively, the feature might be a [good candidate for a plugin](https://github.com/Esri/esri-leaflet/issues?labels=Plugin+Candidate&page=1&state=open).
 
 Esri Leaflet provides generic helper methods for [making requests to ArcGIS REST APIs](http://esri.github.io/esri-leaflet/api-reference/request.html) and for [converting between ArcGIS Geometries and GeoJSON objects](http://esri.github.io/esri-leaflet/api-reference/util.html) that can be used by Leaflet. These methods can be combined to support a wide variety of services with some extra work.
 
@@ -94,15 +94,9 @@ It depends if it meets the criteria above. The feature might be a perfect fit in
 
 ### Which services require authentication?
 
-Premium Esri services like [Directions](https://developers.arcgis.com/en/features/directions/), [Geoenrichment](https://developers.arcgis.com/en/features/geo-enrichment/), and [Spatial Analysis](http://www.arcgis.com/features/features-spatial-analysis.html) all require authentication.
+Most [ready-to-use location services](https://developers.arcgis.com/documentation/mapping-apis-and-services/services/#ready-to-use) require authentication with an API key or oAuth 2 token. See the [security and authentication section](https://developers.arcgis.com/documentation/mapping-apis-and-services/security/) for more details.
 
-Esri Basemaps are free to use and do not require authentication. You can learn more about limits in the [Terms of Use FAQ](https://developers.arcgis.com/en/terms/faq/).
-
-Geocoding is free to use (within monthly limits).  If you need to persist results in your own system you must authenticate with the service when making requests. More information about this is available in the [Esri Leaflet Geocoder summary](https://github.com/Esri/esri-leaflet-geocoder#terms-and-conditions)
-
-Authentication is also required if you want to use ArcGIS Online services that have not been shared publicly.
-
-Learn more about getting [tokens and authentication](https://developers.arcgis.com/authentication/index.html).
+Accessing public services hosted on ArcGIS Online or ArcGIS Enterprise does not require authentication.
 
 ### What are some good Leaflet Plugins?
 
@@ -157,7 +151,3 @@ Esri Leaflet does **not** work when IE<=11 compatibility mode is enabled. see [t
 ### TypeScript Typings
 
 Esri Leaflet isn't a native TypeScript project, but typings can be found in [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/17864). Thank you @strajuser for this contribution!
-
-### Deployment Plan
-
-A paid ArcGIS Online deployment plan is only required for revenue generating applications and applications for commercial/government use. Developers building government applications that consume [open data](http://www.esri.com/software/arcgis/arcgisonline/arcgis-open-data) are _not_ obligated to purchase a deployment plan of their own if the services they consume were published using a paid ArcGIS Online subscription.
