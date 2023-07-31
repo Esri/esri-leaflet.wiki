@@ -113,6 +113,7 @@ Make sure you check out the full list of [Leaflet plugins](http://leafletjs.com/
 * [Leaflet.Locate](https://github.com/domoritz/leaflet-locatecontrol) - Use the HTML 5 Geolocation API to center the map.
 * [Omnivore](https://github.com/mapbox/leaflet-omnivore) - Consume CSV, KML, GPX, WKT and TopoJSON data with Leafelt
 * [Leaflet.MagnifyingGlass](https://github.com/bbecquet/Leaflet.MagnifyingGlass) - A Magnifying glass style interface for Leaflet.
+* [Leaflet-Geoman](https://github.com/geoman-io/leaflet-geoman) - Create and edit geometry layers with custom controls.
 
 ### What browsers does Esri Leaflet support?
 
