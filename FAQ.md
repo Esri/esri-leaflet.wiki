@@ -1,6 +1,6 @@
 * [What are the terms of use for Esri map tiles?](https://github.com/esri/esri-leaflet#terms)
 * [What exactly is Esri Leaflet?  Is it a replacement for Leaflet?](#what-is-esri-leaflet)
-* [Will Esri Leaflet replace the ArcGIS API for JavaScript?](#will-esri-leaflet-replace-the-arcgis-api-for-javascript)
+* [Will Esri Leaflet replace the ArcGIS Maps SDK for JavaScript?](#will-esri-leaflet-replace-the-arcgis-maps-sdk-for-javascript)
 * [What is the benefit of using Esri Leaflet over using Leaflet all by itself?](#why-use-esri-leaflet)
 * [What are the goals of Esri Leaflet?](#what-are-the-goals-of-esri-leaflet)
 * [Can I use Esri Leaflet with Leaflet 0.7.x? 1.x?](#can-i-use-esri-leaflet-with-leaflet-version-1x)
@@ -24,13 +24,13 @@
 
 Esri Leaflet is a collection of API plugins for the open-source javascript mapping library [Leaflet](http://leafletjs.com/).  It is *not* a fork/improvement/replacement for Leaflet, but rather additional code aimed at making it convenient, intuitive (and even pleasurable!) to mashup data and ArcGIS location services in Leaflet applications.
  
-### Will Esri Leaflet replace the ArcGIS API for JavaScript?
+### Will Esri Leaflet replace the ArcGIS Maps SDK for JavaScript?
 
-Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the ArcGIS API for JavaScript and does not provide coverage for all use cases and services that ArcGIS provides. Esri Leaflet only concerns itself with the most commonly used pieces, aiming to make them more easily accessible in Leaflet. Esri Leaflet does not support [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API), 3D scenes or map rotation.
+Absolutely not. Esri Leaflet does not have nearly the level of API completeness as the ArcGIS Maps SDK for JavaScript and does not provide coverage for all use cases and services that ArcGIS provides. Esri Leaflet only concerns itself with the most commonly used pieces, aiming to make them more easily accessible in Leaflet. Esri Leaflet does not support [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API), 3D scenes or map rotation.
 
 While the project is open source, we have no plans to expand the surface area of this API beyond what is already present. This means that you should only choose Esri Leaflet for a project if the current (and future) requirements are already covered. If you're drawn to Leaflet because it plays nice with your JavaScript bundler/loader/framework of choice, check out [`esri-loader`](https://github.com/esri/esri-loader) and the [`arcgis-webpack-plugin`](https://github.com/Esri/arcgis-webpack-plugin).
 
-If you are interested in a comparison of the ArcGIS API for Javascript and Esri Leaflet check out [this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](https://www.youtube.com/watch?v=h1HXau4gycs) of the talk given at the 2018 Esri Developer Summit.
+If you are interested in a comparison of the ArcGIS Maps SDK for Javascript and Esri Leaflet check out [this presentation](http://patrickarlt.github.io/dev-summit-talk-esri-leaflet/#/). There is also a [video](https://www.youtube.com/watch?v=h1HXau4gycs) of the talk given at the 2018 Esri Developer Summit.
 
 ### Why use Esri Leaflet?
 
